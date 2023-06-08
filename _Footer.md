@@ -1,0 +1,1 @@
+Sharp LCD controller [PCB with ESP32-C3](https://github.com/martinberlin/H-spi-adapters/tree/master/1.54-sharp-lcd) | Fasani Corp. 2023
